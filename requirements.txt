@@ -1,0 +1,11 @@
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+langchain-openai
+langchain-anthropic
+
+python-dotenv
+pydantic==2.7.4
+
+duckduckgo-search
+wikipedia
